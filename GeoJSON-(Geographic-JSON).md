@@ -1,5 +1,3 @@
-## GeoJSON (Geographic JSON)
-
 **GeoJSON (Geographic JSON)** is a format for encoding geographical data structures. It is widely used to represent geographical features and their attributes,such as points,lines,polygons,and multiple geometries. The provided code snippet uses the GeoJSON class from the Leaflet library to create and manage GeoJSON layers on the map.
 
 1. Two instances are createdGeoJSON:geoJson andgeoJsonStatic. These variables represent the dynamic and static GeoJSON layers,respectively.
