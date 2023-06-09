@@ -39,6 +39,7 @@ code exemple:
 
 This has to do with updating only those parts of the map (getting GeoJson data) that are within the viewable area. When there is a change in the position of the map (for example, moving or changing the scale), the event is handled moveend,which fires when the map move is complete. After that, the data on the map is updated, and only the GeoJSON data that is within the visible area is sent. Thus, the process of displaying data is optimized.
 
+### Render GeoJSON
 6. We add polygons to the map within the visible area of the screen.
 
 code exemple:
@@ -80,6 +81,7 @@ code exemple:
         }
     }
 
+### Reinitialize each time the moovend event changes
 7. Every time we clear and add new data.
 
 code exemple:
