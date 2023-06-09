@@ -1,0 +1,29 @@
+Tools used in the project
+
+- Development framework:
+    - **Angular CLI**
+- Programming language:
+    - **TypeScript**
+- UI Component Library:
+    - **Native Components**
+- Version control:
+    - **Git**
+- Code hosting and co-development:
+    - **Github**
+- Containerization:
+    - **Docker**
+- Integrated Development Environment (IDE):
+    - **Visual Studio Code**
+    - **WebStorm**
+- Blibraries:
+    - **leaflet**
+    - **html2canvas**
+    - **apexchart**
+    - **jspdf**
+    - **leaflet-geoman**
+    - **RxJS**
+- Plugins
+    - **Leaflet.Deflate**
+    - **leaflet.locatecontrol**
+    - **leaflet.markercluster**
+    - **leaflet.sync**
