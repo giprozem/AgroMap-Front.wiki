@@ -1,6 +1,7 @@
 **GeoJSON (Geographic JSON)** is a format for encoding geographical data structures. It is widely used to represent geographical features and their attributes,such as points,lines,polygons,and multiple geometries. The provided code snippet uses the GeoJSON class from the Leaflet library to create and manage GeoJSON layers on the map.
 
-1. ### Two instances are createdGeoJSON:geoJson andgeoJsonStatic. These variables represent the dynamic and static GeoJSON layers,respectively.
+### Init GeoJSON
+1. Two instances are createdGeoJSON:geoJson andgeoJsonStatic. These variables represent the dynamic and static GeoJSON layers,respectively.
 1. Function onEachFeature defined and passed as an option to the constructorgeoJSON. This function is responsible for handling events and interactions for each element of the GeoJSON layer.
 1. Inside a function onEachFeature event listeners are set for click, hover,and hover on each element. These listeners call the appropriate methods when these events occur,such as handleFeatureClick,handleFeatureHover and featureUnhover.
 1. Method handleFeatureClick is responsible for handling the click event on the GeoJSON element. He sets the flag featureOpen to open the element.
@@ -25,7 +26,8 @@ code exemple:
 
     geoJsonStatic: GeoJSON = geoJSON(undefined);
 
-5. In order to get GeoJson data is usedPOST request to address - [URL/gip/polygons-in-screen/?land\_type=2](https://adminagro.24mycrm.com/gip/polygons-in-screen/). Each time a request is sent, another one is sent:
+### Get polygons
+5. In order to get GeoJson data is used POST request to address - [URL/gip/polygons-in-screen/?land\_type=2](https://adminagro.24mycrm.com/gip/polygons-in-screen/). Each time a request is sent, another one is sent:
 
 code exemple:
 
