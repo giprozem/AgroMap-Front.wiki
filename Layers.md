@@ -1,8 +1,8 @@
-Layers
+## Layers definition
 
 Layers in Leaflet represent different types of geographic data that can be added to a map. They allow you to display various elements on the map, such as tiles, vector objects, markers, polygons, and others.
 
-2 types of layers were applied:
+### Types of layers were applied:
 
 - Tile Layers (layers of tiles): These layers display a grid of map tiles that make up the basemap. They are used to display basemaps from different providers such as
 
@@ -12,11 +12,11 @@ OpenStreetMap,Google Maps or custom tilesets.
 
 rivers,country borders,and others.
 
-Tile Layers (layers of tiles)
+### Tile Layers (layers of tiles)
 
 In turn, 2 types of layers of toys (grids) were used.
 
-1. tileLayer - PRepresents a base tile layer that displays images as a grid (tiles) on a map. It is used to load and display static tiles such as Google Maps tiles.or open street map.
+#### 1. tileLayer - PRepresents a base tile layer that displays images as a grid (tiles) on a map. It is used to load and display static tiles such as Google Maps tiles.or open street map.
 
 Usage example:
 
