@@ -16,7 +16,9 @@ rivers,country borders,and others.
 
 In turn, 2 types of layers of toys (grids) were used.
 
-#### 1. tileLayer - PRepresents a base tile layer that displays images as a grid (tiles) on a map. It is used to load and display static tiles such as Google Maps tiles.or open street map.
+#### 1. tileLayer
+    PRepresents a base tile layer that displays images as a grid (tiles) on a map. It is used to load and display static tiles such as Google Maps 
+    tiles.or open street map.
 
 Usage example:
 
@@ -29,9 +31,9 @@ Usage example:
     } 
 
 
-2. tileLayer.wms -PRepresents a WMS (Web Map Service) layer and is used to download and display dynamic map data from a WMS server. WMS provides the ability to generate
-
-real-time cartographic images,usually in PNGor JPEGformat. Usage example tileLayer.wms:
+#### 2. tileLayer.wms
+    PRepresents a WMS (Web Map Service) layer and is used to download and display dynamic map data from a WMS server. WMS provides the ability to 
+    generate real-time cartographic images,usually in PNGor JPEGformat. Usage example tileLayer.wms:
 
         {
             title: 'Base',
@@ -47,7 +49,8 @@ In this case, we pull data fromGeoServer .
 
 GeoServer -is an open source server platform for spatial data management. It allows the publication of geographic data through standard protocols and provides facilities for processing and analyzing this data. GeoServer supports various data formats and can be used to create web maps and geographic information systems.
 
-3. In order to use these layers, a component was created in which the layers are initialized.
+#### 3. initializing layers
+    In order to use these layers, a component was created in which the layers are initialized.
 
 The method handles changing the selected layer with radio button data from geoserver (tileLayer).![](Aspose.Words.86ab8158-4e46-4b16-837c-4cbdfd730add.060.png)
 
