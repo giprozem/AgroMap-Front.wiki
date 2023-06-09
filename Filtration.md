@@ -20,22 +20,22 @@
 
  code exemple:
 
-        let polygons: GeoJSON;
-        There is a request to the server depending on the valueland_type which
-        changes in the form of filtering.
-        polygons = await this.api.map.getPolygonsInScreen({
-        latLngBounds: mapBounds,
-        land_type: landType.id,
-        });
+    let polygons: GeoJSON;
+    There is a request to the server depending on the valueland_type which
+    changes in the form of filtering.
+    polygons = await this.api.map.getPolygonsInScreen({
+      latLngBounds: mapBounds,
+      land_type: landType.id,
+    });
 
 
-        this.mapData.geoJson.options.snapIgnore = true;
-        this.mapData.geoJson.options.pmIgnore = true;
-        this.mapData.geoJson.options.style = {
-        fillOpacity: 0,
-        weight: 0.4,
-        };
+    this.mapData.geoJson.options.snapIgnore = true;
+    this.mapData.geoJson.options.pmIgnore = true;
+    this.mapData.geoJson.options.style = {
+       fillOpacity: 0,
+       weight: 0.4,
+    };
 
 
-        this.mapData.geoJson.addData(polygons);
+    this.mapData.geoJson.addData(polygons);
 
